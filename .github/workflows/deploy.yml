@@ -1,7 +1,7 @@
 # Workflow автоматической публикации сайта на GitHub Pages.
 # Размещается в репозитории по пути: .github/workflows/deploy.yml
 
-name: Deploy static site   # название workflow (видно на вкладке Actions)
+name: Deploy static site 
 
 
 on:
