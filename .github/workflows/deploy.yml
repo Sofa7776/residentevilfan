@@ -3,13 +3,13 @@
 
 name: Deploy static site   # название workflow (видно на вкладке Actions)
 
-# Триггер: запуск при каждом push в ветку main (и вручную кнопкой)
+
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
 
-# Права, необходимые для публикации на GitHub Pages
+
 permissions:
   contents: read    # чтение файлов репозитория
   pages: write      # разрешение на публикацию в Pages
